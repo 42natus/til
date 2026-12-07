@@ -18,6 +18,8 @@ I am definitely not the owner/"comer-uper" of this idea. I first saw this from [
 
 - [Git](#git)
 
+- [RSpec](#rspec)
+
 ---
 
 ### GitHub
@@ -35,3 +37,7 @@ I am definitely not the owner/"comer-uper" of this idea. I first saw this from [
 ### Git
 
 - [Get a Neat View of a Repo's Commit History](git/get-a-neat-view-of-a-repos-commit-history.md)
+
+### RSpec
+
+- [Understand the Scope of Variables in Hooks](rspec/understand-the-scope-of-variables-in-hooks.md)
