@@ -18,7 +18,7 @@ I saw that and wondered, "Well, why not a plain old local variable?" Since `befo
 
 So I ran a quick test: I copied and reorganised tutorialspoint's code in a directory on my computer, ran it to make sure it all worked, converted all appearances of the instance variables to local variables (`@simple_class` --> `simple_class`) in both the hooks and `it` groups, and then I ran the tests again.
 
-This returned the `NameError` errors that elucidated that I'd slightly misunderstood hooks...due to an exagerration — in my mind — of their abilities.
+This returned the `NameError` errors that elucidated that I'd slightly misunderstood hooks...due to an exaggeration — in my mind — of their abilities.
 
 ### How `before(:each)` hooks actually scope variables
 
