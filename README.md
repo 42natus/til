@@ -41,3 +41,5 @@ I am definitely not the owner/"comer-uper" of this idea. I first saw this from [
 ### RSpec
 
 - [Understand the Scope of Variables in Hooks](rspec/understand-the-scope-of-variables-in-hooks.md)
+
+- [Always Output with `documentation` Formatter](rspec/always-output-with-documentation-formatter.md)
