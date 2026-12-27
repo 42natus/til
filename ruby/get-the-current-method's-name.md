@@ -1,4 +1,4 @@
-# Get Current Method Name
+# Get the Current Method's Name
 
 In creating my own custom enumerables (a project in The Odin Project) I saw this fun little thing: `__method__` in the [docs for `Object#to_enum`](https://docs.ruby-lang.org/en/3.4/Object.html#method-i-to_enum) and, apparently, all it does is return the name of the current method as a symbol.
 
